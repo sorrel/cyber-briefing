@@ -93,11 +93,16 @@ def test_leaves_piped_output_alone(monkeypatch):
     assert out.getvalue() == "plain\n"
 
 
-def test_restores_the_streams_after_an_exit(monkeypatch):
-    terminal = _terminal(monkeypatch)
-    with pytest.raises(SystemExit), spaced_output():
+def _print_then_exit():
+    with spaced_output():
         print("bye")
         raise SystemExit(1)
+
+
+def test_restores_the_streams_after_an_exit(monkeypatch):
+    terminal = _terminal(monkeypatch)
+    with pytest.raises(SystemExit):
+        _print_then_exit()
     assert sys.stdout is terminal
     assert terminal.getvalue() == "\nbye\n\n"
 
