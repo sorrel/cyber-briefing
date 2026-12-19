@@ -31,3 +31,6 @@ required-version = ">=0.13.4"
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/cyberbriefing"]
+
+[tool.pytest.ini_options]
+markers = ['slow: takes a second or more; the quick core run (pytest -m "not slow") leaves it out']
