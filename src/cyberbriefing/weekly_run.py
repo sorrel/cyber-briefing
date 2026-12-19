@@ -17,6 +17,7 @@ from cyberbriefing import config_loader
 from cyberbriefing.db import state
 from cyberbriefing.delivery.bear import deliver_to_stdout
 from cyberbriefing.delivery.dispatch import deliver
+from cyberbriefing.spacing import spaced
 from cyberbriefing.weekly.formatter import format_weekly
 from cyberbriefing.weekly.reader import read_week
 from cyberbriefing.weekly.summariser import summarise_week
@@ -93,6 +94,7 @@ def run_weekly(output_dir: Path, run_date: date, dry_run: bool,
     return 0
 
 
+@spaced
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description="Weekly cyber summary")
     parser.add_argument("--dry-run", action="store_true",

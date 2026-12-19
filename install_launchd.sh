@@ -14,6 +14,7 @@
 # between the two archetypes.
 
 set -euo pipefail
+echo; trap echo EXIT  # a blank line before and after everything printed
 
 SCRIPT_DIR="$( cd "$( dirname "${BASH_SOURCE[0]}" )" && pwd )"
 LAUNCH_AGENTS="$HOME/Library/LaunchAgents"

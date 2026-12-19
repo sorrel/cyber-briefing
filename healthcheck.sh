@@ -4,6 +4,7 @@
 # Run any time: ./healthcheck.sh
 
 set -u
+trap echo EXIT  # the first heading opens with a blank line; this closes with one
 
 REPO="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 PLIST_INSTALLED="$HOME/Library/LaunchAgents/com.cyberbriefing.daily.plist"

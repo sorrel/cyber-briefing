@@ -43,6 +43,7 @@ from cyberbriefing.prioritiser.clusterer import cluster_items
 from cyberbriefing.delivery.formatter import DEFAULT_MAX_VULN_ITEMS, format_briefing
 from cyberbriefing.delivery.bear import deliver_to_stdout
 from cyberbriefing.delivery.dispatch import deliver
+from cyberbriefing.spacing import spaced
 
 
 def setup_logging(verbose: bool = False) -> None:
@@ -551,6 +552,7 @@ class _ColouredHelp(argparse.HelpFormatter):
         return result.replace("usage:", f"{self.BOLD}usage:{self.RESET}")
 
 
+@spaced
 def main():
     parser = argparse.ArgumentParser(
         description=(
