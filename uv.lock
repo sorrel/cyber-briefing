@@ -260,11 +260,11 @@ wheels = [
 
 [[package]]
 name = "feedparser-sgmllib"
-version = "2.1.0"
+version = "2.2.0"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/da/df/38596299216e5c22d60ed7f97902bb2bc72cfb95f732400f4fa976fd2e62/feedparser_sgmllib-2.1.0.tar.gz", hash = "sha256:61facf2918c4389b5b00714f76c5e03431ffcd94cd1f51d657edd6cd7c396579", size = 26845, upload-time = "2026-08-02T21:27:53.891Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/9a/5c/1f9673805e0bc05b9e2fb8efbf4e55a7b506bab571709e08d2f04db138a0/feedparser_sgmllib-2.2.0.tar.gz", hash = "sha256:531a9eb2ad4d91e4a7bfebd1bdfbba7d46b72ee54a787d55cc435cdc2c459545", size = 32167, upload-time = "2026-12-21T11:57:29.033Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/85/a0/79a31f898092e145bd66e2b338fb0656979acb2bbbcae8220940fbfcd820/feedparser_sgmllib-2.1.0-py3-none-any.whl", hash = "sha256:2cab2d43b95a954f920f18aebce7a4dbbb3f539780b127e2aa114f579821e01d", size = 11652, upload-time = "2026-08-02T21:27:52.894Z" },
+    { url = "https://files.pythonhosted.org/packages/47/97/c6acb712f0e194ca16f249a7a6b8760c39098e49a96104b135721694386c/feedparser_sgmllib-2.2.0-py3-none-any.whl", hash = "sha256:291234ce8ef9c212f25736a006b38c2cda22efa06ac1b1965290c96cde32b19e", size = 13183, upload-time = "2026-12-21T11:57:27.886Z" },
 ]
 
 [[package]]
